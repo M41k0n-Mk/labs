@@ -1,0 +1,7 @@
+/workspaces/labs/lab02-cache-stampede-prod/src/main/java/com/labs/catalog/CatalogApplication.java
+/workspaces/labs/lab02-cache-stampede-prod/src/main/java/com/labs/catalog/application/GetProductCatalogUseCase.java
+/workspaces/labs/lab02-cache-stampede-prod/src/main/java/com/labs/catalog/domain/model/ProductCatalogItem.java
+/workspaces/labs/lab02-cache-stampede-prod/src/main/java/com/labs/catalog/domain/port/out/CatalogCachePort.java
+/workspaces/labs/lab02-cache-stampede-prod/src/main/java/com/labs/catalog/infrastructure/adapter/in/web/CatalogController.java
+/workspaces/labs/lab02-cache-stampede-prod/src/main/java/com/labs/catalog/infrastructure/adapter/out/RedisCatalogCacheAdapter.java
+/workspaces/labs/lab02-cache-stampede-prod/src/main/java/com/labs/catalog/infrastructure/config/CatalogExceptionHandler.java

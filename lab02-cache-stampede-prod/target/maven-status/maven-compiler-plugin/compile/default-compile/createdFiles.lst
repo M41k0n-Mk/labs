@@ -1,0 +1,8 @@
+com/labs/catalog/CatalogApplication.class
+com/labs/catalog/domain/port/out/CatalogCachePort.class
+com/labs/catalog/domain/model/ProductCatalogItem.class
+com/labs/catalog/application/GetProductCatalogUseCase.class
+com/labs/catalog/infrastructure/adapter/in/web/CatalogController.class
+com/labs/catalog/infrastructure/adapter/out/RedisCatalogCacheAdapter.class
+com/labs/catalog/infrastructure/config/CatalogExceptionHandler.class
+com/labs/catalog/infrastructure/adapter/in/web/CatalogController$UseCaseConfig.class

@@ -1,0 +1,24 @@
+server:
+  port: 8080
+  shutdown: graceful # Permite drenar requisições em voo durante rolling updates no Kubernetes.
+
+spring:
+  lifecycle:
+    timeout-per-shutdown-phase: 20s # Limite máximo de espera para graceful shutdown.
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost} # Configurável por env/Secret no K8s.
+      port: ${REDIS_PORT:6379}
+      timeout: 500ms # Fail-fast em caso de degradação do Redis.
+
+catalog:
+  cache:
+    ttl-seconds: 60 # TTL base da entrada.
+    jitter-max-seconds: 15 # Dispersão aleatória para evitar expiração simultânea.
+    stale-window-seconds: 30 # Janela extra para stale-while-revalidate.
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
