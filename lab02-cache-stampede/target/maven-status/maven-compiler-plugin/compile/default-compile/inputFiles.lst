@@ -1,0 +1,5 @@
+/workspaces/labs/lab02-cache-stampede/src/main/java/com/labs/stampede/CatalogCacheService.java
+/workspaces/labs/lab02-cache-stampede/src/main/java/com/labs/stampede/CatalogExceptionHandler.java
+/workspaces/labs/lab02-cache-stampede/src/main/java/com/labs/stampede/CatalogExceptions.java
+/workspaces/labs/lab02-cache-stampede/src/main/java/com/labs/stampede/CatalogInputGuard.java
+/workspaces/labs/lab02-cache-stampede/src/main/java/com/labs/stampede/ProductRepository.java
