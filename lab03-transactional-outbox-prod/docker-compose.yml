@@ -1,0 +1,19 @@
+services:
+  postgres: # Banco relacional local com Flyway para simular RDS PostgreSQL.
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: outbox_db
+      POSTGRES_USER: outbox_user
+      POSTGRES_PASSWORD: outbox_pass
+    ports:
+      - "5432:5432"
+  outbox-api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/outbox_db
+      DB_USER: outbox_user
+      DB_PASSWORD: outbox_pass
+    depends_on:
+      - postgres

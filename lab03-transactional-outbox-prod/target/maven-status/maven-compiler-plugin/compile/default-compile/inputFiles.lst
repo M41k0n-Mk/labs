@@ -1,0 +1,7 @@
+/workspaces/labs/lab03-transactional-outbox-prod/src/main/java/com/labs/outbox/OutboxProdApplication.java
+/workspaces/labs/lab03-transactional-outbox-prod/src/main/java/com/labs/outbox/application/UpdateProductPriceUseCase.java
+/workspaces/labs/lab03-transactional-outbox-prod/src/main/java/com/labs/outbox/domain/model/ProductPriceUpdate.java
+/workspaces/labs/lab03-transactional-outbox-prod/src/main/java/com/labs/outbox/domain/port/out/OutboxStorePort.java
+/workspaces/labs/lab03-transactional-outbox-prod/src/main/java/com/labs/outbox/infrastructure/adapter/in/web/ProductPriceController.java
+/workspaces/labs/lab03-transactional-outbox-prod/src/main/java/com/labs/outbox/infrastructure/adapter/out/JdbcOutboxStoreAdapter.java
+/workspaces/labs/lab03-transactional-outbox-prod/src/main/java/com/labs/outbox/infrastructure/config/OutboxExceptionHandler.java

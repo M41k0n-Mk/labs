@@ -1,0 +1,16 @@
+name: lab03-ci
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: temurin
+          cache: maven
+      - run: mvn -B verify # Executa testes e gera relatório JaCoCo.
+        working-directory: lab03-transactional-outbox-prod

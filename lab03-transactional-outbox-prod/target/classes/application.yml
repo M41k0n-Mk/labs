@@ -1,0 +1,26 @@
+server:
+  port: 8080
+  shutdown: graceful # Permite drenar requisições e transações em voo durante rolling updates no K8s.
+
+spring:
+  lifecycle:
+    timeout-per-shutdown-phase: 20s # Janela máxima para encerramento gracioso.
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/outbox_db}
+    username: ${DB_USER:outbox_user}
+    password: ${DB_PASSWORD:outbox_pass}
+    hikari:
+      maximum-pool-size: 10 # Evita esgotar conexões do PostgreSQL sob concorrência.
+      connection-timeout: 3000
+  flyway:
+    enabled: true # Versionamento de schema reproduzível entre dev, hom e prod.
+
+outbox:
+  sqs:
+    queue-url: ${OUTBOX_SQS_QUEUE_URL:https://sqs.us-east-1.amazonaws.com/000000000000/lab03-outbox-dev}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
