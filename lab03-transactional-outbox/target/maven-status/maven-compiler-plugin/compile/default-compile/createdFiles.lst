@@ -1,0 +1,10 @@
+com/labs/outbox/OutboxExceptionHandler.class
+com/labs/outbox/OutboxExceptions$VersionConflictException.class
+com/labs/outbox/OutboxExceptions$InvalidAggregateException.class
+com/labs/outbox/OutboxExceptions.class
+com/labs/outbox/OutboxInputGuard.class
+com/labs/outbox/OutboxExceptions$OutboxDomainException.class
+com/labs/outbox/DualWriteVsOutboxService$CacheEntry.class
+com/labs/outbox/DualWriteVsOutboxService$ProductRow.class
+com/labs/outbox/DualWriteVsOutboxService.class
+com/labs/outbox/OutboxEvent.class
